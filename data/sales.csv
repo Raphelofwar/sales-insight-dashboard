@@ -1,0 +1,17 @@
+Date,Product,Category,Region,Units,Unit_Price
+2026-01-05,Laptop,Technology,North,3,850
+2026-01-08,Keyboard,Accessories,South,10,45
+2026-01-12,Monitor,Technology,East,5,260
+2026-01-18,Mouse,Accessories,West,12,30
+2026-02-03,Laptop,Technology,South,2,850
+2026-02-10,Headphones,Accessories,North,8,65
+2026-02-15,Monitor,Technology,West,4,260
+2026-02-22,Keyboard,Accessories,East,7,45
+2026-03-04,Laptop,Technology,East,4,850
+2026-03-11,Mouse,Accessories,North,15,30
+2026-03-18,Headphones,Accessories,South,9,65
+2026-03-25,Monitor,Technology,North,6,260
+2026-04-02,Keyboard,Accessories,West,11,45
+2026-04-09,Laptop,Technology,North,3,850
+2026-04-16,Mouse,Accessories,East,14,30
+2026-04-23,Headphones,Accessories,West,10,65

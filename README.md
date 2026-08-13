@@ -4,6 +4,13 @@ An interactive sales analytics dashboard built with Python, Pandas, Streamlit an
 
 The application transforms raw sales data into business insights through dynamic KPIs, interactive charts and multiple filtering options.
 
+# 🌐 Live Demo
+
+Try the dashboard online:
+
+**https://rafael-sales-dashboard.streamlit.app**
+
+
 ## 🚀 Features
 
 - 💰 Total sales calculation
